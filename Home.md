@@ -1,4 +1,4 @@
-### Welcome to the ApiRestCrud-SkinsVideojuego wiki!
+## Welcome to the ApiRestCrud-SkinsVideojuego wiki!
 
 Esta Api se creó a partir del reto de programación lanzado por JUMP2DIGITAL, que tendrá como fin poner a prueba las diferentes habilidades de los nuevos programadores de diferentes lugares, dicha actividad se llevará a cabo el día 17 de Noviembre en la Fira de Barcelona(Montjuïc).
 
