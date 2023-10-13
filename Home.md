@@ -1,3 +1,12 @@
 ### Welcome to the ApiRestCrud-SkinsVideojuego wiki!
 
-![Captura](https://github.com/Luiso-o/ApiRestCrud-SkinsVideojuego/assets/128043647/c2d93e7f-7e7f-4005-9934-812a853f8768)
+Esta Api se creó a partir del reto de programación lanzado por JUMP2DIGITAL, que tendrá como fin poner a prueba las diferentes habilidades de los nuevos programadores de diferentes lugares, dicha actividad se llevará a cabo el día 17 de Noviembre en la Fira de Barcelona(Montjuïc).
+
+## Estructura de la api - parte BackEnd:
+Api Crud donde se gestionan los Skins de Jugadores almacenados en una base de datos no relacional (MongoDB),
+la estructura es de microservicios usando Spring boot como esqueleto.
+
+##Controladores
+- SkinConroller
+- PlayerController
+
