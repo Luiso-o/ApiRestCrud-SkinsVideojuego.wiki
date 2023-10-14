@@ -12,3 +12,7 @@
 
 Es posible que experimentes problemas con las configuracion de Intellij cuando arranques los test, asegurate que tienes la configuracion deesta manera
 ![configurar test](https://github.com/Luiso-o/ApiRestCrud-SkinsVideojuego/assets/128043647/4e6dff6b-aa5c-449b-b358-891677b56e1c)
+
+### Funcionalidad de la Api
+![Api Game-skins](https://github.com/Luiso-o/ApiRestCrud-SkinsVideojuego/assets/128043647/1bbed9d0-adb2-4755-99b9-52c1e1ee3006)
+
