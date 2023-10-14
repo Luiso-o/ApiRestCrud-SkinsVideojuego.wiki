@@ -10,3 +10,4 @@ la estructura es de microservicios usando Spring boot como esqueleto.
 - SkinConroller
 - PlayerController
 
+![Entorno de prueba](https://github.com/Luiso-o/ApiRestCrud-SkinsVideojuego/assets/128043647/3dc0b418-dfd3-4a8a-9672-1b5822984f46)
