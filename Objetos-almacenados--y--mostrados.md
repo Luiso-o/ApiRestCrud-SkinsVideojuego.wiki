@@ -38,6 +38,6 @@
     * "level": "PRINCIPIANTE"                         
  * }
 
-### DESCARGA EL FORMATO COMPLETO DEL CONTROLADOR Y OBJETOS SI LO DECEAS.
+### Si lo deseas también puedes descargar la esta estructura en un archivo txt
 [controller + objetos.txt](https://github.com/Luiso-o/ApiRestCrud-SkinsVideojuego/files/12907931/controller.%2B.objetos.txt)
 
