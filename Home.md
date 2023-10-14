@@ -6,7 +6,7 @@ Esta Api se creó a partir del reto de programación lanzado por JUMP2DIGITAL, q
 Api Crud donde se gestionan los Skins de Jugadores almacenados en una base de datos no relacional (MongoDB),
 la estructura es de microservicios usando Spring boot como esqueleto.
 
-##Controladores
+## Controladores
 # SkinConroller
 * POST: /skins/add = Crea un nuevo skin y lo guarda en la base de datos.
 * DELETE: /skins/delete = Elimina un skin de la base de datos.
