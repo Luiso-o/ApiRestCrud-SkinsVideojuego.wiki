@@ -10,4 +10,6 @@ la estructura es de microservicios usando Spring boot como esqueleto.
 - SkinConroller
 - PlayerController
 
+Como entorno de prueba usamos Swagger para verificar los diferentes endpoinds, puedes acceder al entorno una ves arrancada la Api usando el siguiente enlace http://localhost:8080/swagger-ui/index.html#/
+
 ![Entorno de prueba](https://github.com/Luiso-o/ApiRestCrud-SkinsVideojuego/assets/128043647/3dc0b418-dfd3-4a8a-9672-1b5822984f46)
