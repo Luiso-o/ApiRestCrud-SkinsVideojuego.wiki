@@ -1,5 +1,5 @@
 ### SkinConroller
-* POST: /skins/add = Crea un nuevo skin y lo guarda en la base de datos.
+* POST: /skins/add = Crea un nuevo skin y lo guarda en la base de datos | return 201(CREATED) + SkinDto.json
 * DELETE: /skins/delete = Elimina un skin de la base de datos.
 * PUT: /skins/update = Permite modificar datos de una skin determinada.
 * GET: /skins/getAll = Muestra la lista de skins disponibles.
