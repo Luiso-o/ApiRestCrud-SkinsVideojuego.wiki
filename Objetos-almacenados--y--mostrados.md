@@ -37,3 +37,7 @@
     * "tipo": "GUERRERO",                               
     * "level": "PRINCIPIANTE"                         
  * }
+
+### DESCARGA EL FORMATO COMPLETO DEL CONTROLADOR Y OBJETOS SI LO DECEAS.
+[controller + objetos.txt](https://github.com/Luiso-o/ApiRestCrud-SkinsVideojuego/files/12907931/controller.%2B.objetos.txt)
+
