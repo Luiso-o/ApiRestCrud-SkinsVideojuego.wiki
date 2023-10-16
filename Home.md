@@ -11,7 +11,7 @@ Como entorno de prueba usamos Swagger para verificar los diferentes endpoinds, p
 
 ## MongoDB
 
-Datos de prueba para MondoDB
+Puedes usar estos datos de prueba para MondoDB si lo deseas, de lo contrario la base de datos se generará automaticamente bacía.
 * [skins_video_game.Skins.json](https://github.com/Luiso-o/ApiRestCrud-SkinsVideojuego/files/12918027/skins_video_game.Skins.json)
 
 * [skins_video_game.players.json](https://github.com/Luiso-o/ApiRestCrud-SkinsVideojuego/files/12918030/skins_video_game.players.json)
