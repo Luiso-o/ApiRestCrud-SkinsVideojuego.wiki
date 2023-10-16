@@ -8,3 +8,7 @@ la estructura es de microservicios usando Spring boot como esqueleto.
 
 Como entorno de prueba usamos Swagger para verificar los diferentes endpoinds, puedes acceder al entorno una ves arrancada la Api usando el siguiente enlace http://localhost:8080/swagger-ui/index.html#/
 
+Datos de prueba para MondoDB
+[skins_video_game.Skins.json](https://github.com/Luiso-o/ApiRestCrud-SkinsVideojuego/files/12918027/skins_video_game.Skins.json)
+
+[skins_video_game.players.json](https://github.com/Luiso-o/ApiRestCrud-SkinsVideojuego/files/12918030/skins_video_game.players.json)
