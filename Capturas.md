@@ -5,10 +5,10 @@
 ![Captura](https://github.com/Luiso-o/ApiRestCrud-SkinsVideojuego/assets/128043647/49753af7-ace4-434e-a0f6-9eb7c413738f)
 
 ### Testing 
-![testing](https://github.com/Luiso-o/ApiRestCrud-SkinsVideojuego/assets/128043647/fbb1b429-7d59-4ee9-97e8-b10447710130)
+![Captura](https://github.com/Luiso-o/ApiRestCrud-SkinsVideojuego/assets/128043647/8c66f5e6-052f-4738-9609-584ce67e7d5c)
 
 ### Entorno de prueba
-![Captura](https://github.com/Luiso-o/ApiRestCrud-SkinsVideojuego/assets/128043647/38f972bc-0514-4183-b300-a3af4f9a1a97)
+![Captura2](https://github.com/Luiso-o/ApiRestCrud-SkinsVideojuego/assets/128043647/c4b087ff-81c7-44e0-91ea-2ded1d23a106)
 
 Es posible que experimentes problemas con las configuracion de Intellij cuando arranques los test, asegurate que tienes la configuracion deesta manera
 ![configurar test](https://github.com/Luiso-o/ApiRestCrud-SkinsVideojuego/assets/128043647/4e6dff6b-aa5c-449b-b358-891677b56e1c)
